@@ -1,6 +1,6 @@
 # Laravel One-to-One Student Management System
 
-![Laravel](https://img.shields.io/badge/Laravel-v10-red)
+![Laravel](https://img.shields.io/badge/Laravel-v12-red)
 ![PHP](https://img.shields.io/badge/PHP-8.2-blue)
 ![GitHub](https://img.shields.io/badge/GitHub-Repo-black)
 
